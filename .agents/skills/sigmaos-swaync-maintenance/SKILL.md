@@ -1,6 +1,6 @@
 ---
 name: sigmaos-swaync-maintenance
-description: Maintain SigmaOS-swaync (system): SigmaOS SigmaOS-swaync component
+description: "Maintain SigmaOS-swaync (system): SigmaOS SigmaOS-swaync component"
 ---
 
 # SigmaOS-swaync Maintenance & Parity Skill
