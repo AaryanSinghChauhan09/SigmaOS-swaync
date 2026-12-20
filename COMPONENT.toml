@@ -3,7 +3,7 @@ name = "SigmaOS-swaync"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-swaync component"
+description = "swaync — swaync notification-daemon IPC client for SigmaOS"
 upstream = []
 
 [contract]
