@@ -4,7 +4,7 @@ swaync — swaync notification-daemon IPC client for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-swaync`
 - **Maturity:** Implemented
 - **Language:** rust
 
