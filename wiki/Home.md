@@ -1,10 +1,10 @@
 # SigmaOS-swaync
 
-swaync — swaync notification-daemon IPC client for SigmaOS.
+Swaync notification-daemon IPC client for SigmaOS.
 
 ## Overview
 
-`SigmaOS-swaync` — swaync — swaync notification-daemon IPC client for SigmaOS. It follows the fleet-wide
+`SigmaOS-swaync` — Swaync notification-daemon IPC client for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

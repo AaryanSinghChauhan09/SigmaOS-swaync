@@ -1,6 +1,6 @@
 # SigmaOS-swaync
 
-- **Description:** swaync — swaync notification-daemon IPC client for SigmaOS
+- **Description:** Swaync notification-daemon IPC client for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~512 non-empty LOC
 - **Tests:** `tests/` present

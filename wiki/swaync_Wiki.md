@@ -1,6 +1,6 @@
 # SigmaOS-swaync Component Wiki
 
-swaync — swaync notification-daemon IPC client for SigmaOS
+Swaync notification-daemon IPC client for SigmaOS
 
 ## Component contract
 
