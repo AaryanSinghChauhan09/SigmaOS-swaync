@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "swaync — swaync notification-daemon IPC client for SigmaOS"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
